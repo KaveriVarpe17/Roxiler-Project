@@ -1,0 +1,16 @@
+Command to run:
+1. Backend:
+1) cd backend
+2) npm install
+3) Database:
+  CREATE DATABASE store_rating_system;
+4) npm start
+5) npm run dev
+
+2.Frontend
+1) cd frontend
+2) npm install
+3) npm run dev
+
+3. Open Browser
+http://localhost:5173
